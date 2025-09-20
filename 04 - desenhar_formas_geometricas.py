@@ -14,6 +14,9 @@ cv2.line(img, (0,0), (500,500), (0,0,255), 5) # Linha Vermelha
 cv2.putText(img, "Breno Santos", (160,250), # Parte um 
 cv2.FONT_HERSHEY_SIMPLEX, 1, (200,200,200), 2) # Parte dois
 
+# Exibir a imagem
 cv2.imshow("Meu desenho", img)
+# Esperar ate pressionar uma tecla
 cv2.waitKey(0)
+# Destruir as janelas abertas
 cv2.destroyAllWindows()

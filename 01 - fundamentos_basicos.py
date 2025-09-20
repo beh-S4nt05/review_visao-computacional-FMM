@@ -2,7 +2,7 @@
 import cv2
 
 # Carregar imagem 
-img = cv2.imread("./imgs/PonteLindaBeiraMar.jpg")
+img = cv2.imread("./imgs/BelaFotoItalia.png")
 
 # Exibir imagem em uma janela
 cv2.imshow("Minha imagem", img)

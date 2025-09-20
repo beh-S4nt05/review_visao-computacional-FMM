@@ -1,7 +1,7 @@
 # rotacionar_imagem.py
 import cv2
 
-img = cv2.imread("../imgs/image01.png")
+img = cv2.imread("./imgs/image01.png")
 
 # Rotação 90º
 rotate90 = cv2.rotate(img, cv2.ROTATE_90_CLOCKWISE)

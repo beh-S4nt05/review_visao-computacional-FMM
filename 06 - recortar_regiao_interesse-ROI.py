@@ -2,10 +2,10 @@
 import cv2
 
 # Leitura da imagem
-img = cv2.imread("./imgs/BelaFotoItália.jpg")
+img = cv2.imread("./imgs/PonteLindaBeiraMar.png")
 
 # Selecionar região (y1:y2), (x1:x2)
-roi = img[50:200, 100:300]
+roi = img[300:506, 300:490]
 
 # Exibir as imagens
 cv2.imshow("Original", img)

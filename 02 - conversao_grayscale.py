@@ -2,7 +2,7 @@
 import cv2
 
 # Leitura da imagem
-img = cv2.imread("./imgs/BelaFotoItália.jpg")
+img = cv2.imread("./imgs/PonteLindaBeiraMar.png")
 # Guardando a imagem preto e branco
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 

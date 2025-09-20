@@ -2,7 +2,7 @@
 import cv2
 
 # Leitura da imagem
-img = cv2.imread("./imgs/BelaFotoItália.jpg")
+img = cv2.imread("./imgs/BelaFotoItalia.png")
 # Aplicando o negativo
 negativo = 255 - img
 
