@@ -22,9 +22,8 @@ Este projeto é uma coleção de exemplos práticos usando a biblioteca OpenCV p
 
 10. **Desenhar com o mouse**: Aqui você aprenderá a desenhar em uma imagem usando o mouse.
 
-11. **Trabalhando com vídeo e interatividade**: Nesta último atividade, você aprenderá a capturar vídeo de uma câmera e interagir com ele.
+11. **Trabalhando com vídeo e interatividade**: Nesta atividade, você aprenderá a capturar vídeo de uma câmera e interagir com ele.
+
+12. **Desenhando com mouse**: Nesta última atividade, você irá aprender a fazer desenhos com o mouse usando o click do botão.
 
 Este projeto é uma ótima maneira de aprender a usar a biblioteca OpenCV para manipulação de imagens e vídeo.
-
->
-> 
